@@ -1,0 +1,8 @@
+hypothesis,label,pair,group_growth_pct,rest_growth_pct,gap_pp,ci_lo,ci_hi,group_courses,group_ugrad_base
+gened,Gen Ed courses,S26->S27,4.605,-0.5079,5.113,-32.49,74.35,13,1064
+small,Small classes (≤12 undergrads per section),S26->S27,9.041,-2.195,11.24,0.8957,22.5,355,2920
+grad,Graduate-level courses,S26->S27,-9.494,0.4195,-9.914,-22.85,4.699,86,969
+cs,Computer Science,S26->S27,-19.41,0.973,-20.38,-33.99,-0.6177,20,912
+seas,Other SEAS departments,S26->S27,-0.7252,-0.1212,-0.6039,-15.8,15.89,47,1379
+quant,"Math, Stat, Physics, Econ, Chem",S26->S27,3.412,-1.643,5.054,-5.897,18.01,105,4719
+premed,Pre-med core courses,S26->S27,5.96,-0.9517,6.911,-4.714,21.43,17,1829

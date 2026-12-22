@@ -1,0 +1,15 @@
+hypothesis,label,season,pair,gap_pp,ci_lo,ci_hi,pre_pairs,pre_min,pre_max,pre_mean,pre_sd,z_vs_pre,outside_pre_range
+gened,Gen Ed courses,Fall,F25->F26,14.57,-9.666,36.87,4,-13.45,18.68,-1.092,14.05,1.115,False
+small,Small classes (≤12 undergrads per section),Fall,F25->F26,13.88,5.62,21.91,4,8.632,18.75,12.9,4.251,0.2316,False
+grad,Graduate-level courses,Fall,F25->F26,-7.949,-19.65,3.081,4,-0.03846,28.84,11.52,14.07,-1.384,True
+cs,Computer Science,Fall,F25->F26,-26,-38.86,-1.918,4,-24.15,12.85,-5.368,15.38,-1.341,True
+seas,Other SEAS departments,Fall,F25->F26,-0.1183,-16.86,12.69,4,-12.94,26.94,3.309,17.48,-0.196,False
+quant,"Math, Stat, Physics, Econ, Chem",Fall,F25->F26,-1.042,-9.64,8.458,4,-1.241,9.209,3.993,4.267,-1.18,False
+premed,Pre-med core courses,Fall,F25->F26,-1.443,-9.117,6.203,4,-5.724,15.61,2.766,9.07,-0.4641,False
+gened,Gen Ed courses,Spring,S25->S26,-14.14,-42.59,26.3,3,-34.95,17.28,-1.672,28.91,-0.4311,False
+small,Small classes (≤12 undergrads per section),Spring,S25->S26,14.72,6.047,23.67,3,9.92,20.27,15.13,5.175,-0.07826,False
+grad,Graduate-level courses,Spring,S25->S26,3.32,-11.35,21,3,-0.991,28.15,10.83,15.32,-0.4904,False
+cs,Computer Science,Spring,S25->S26,-13.9,-27.3,2.803,3,-25.2,4.146,-12.03,14.9,-0.1259,False
+seas,Other SEAS departments,Spring,S25->S26,-0.6023,-9.694,8.879,3,-0.7891,11.1,5.883,6.077,-1.067,False
+quant,"Math, Stat, Physics, Econ, Chem",Spring,S25->S26,1.794,-9.23,12.3,3,-1.343,8.011,2.386,4.957,-0.1194,False
+premed,Pre-med core courses,Spring,S25->S26,7.083,-3.982,19.65,3,-9.518,5.131,-3.488,7.66,1.38,True

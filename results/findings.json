@@ -1,0 +1,941 @@
+{
+ "terms": {
+  "first": "Fall 2021",
+  "last": "Spring 2027",
+  "n": 12,
+  "sections": 35072
+ },
+ "cs_share": {
+  "F21": 6.36,
+  "S22": 6.62,
+  "F22": 6.53,
+  "S23": 6.36,
+  "F23": 6.71,
+  "S24": 6.14,
+  "F24": 5.83,
+  "S25": 6.07,
+  "F25": 5.17,
+  "S26": 4.72,
+  "F26": 4.5,
+  "S27": 4.2
+ },
+ "sections": {
+  "F21": 2758,
+  "S22": 2891,
+  "F22": 2865,
+  "S23": 2946,
+  "F23": 2968,
+  "S24": 3059,
+  "F24": 3024,
+  "S25": 3031,
+  "F25": 3048,
+  "S26": 3057,
+  "F26": 2938,
+  "S27": 2487
+ },
+ "panel": {
+  "F25->F26": {
+   "courses": 625,
+   "ugrad_t0": 20318,
+   "ugrad_t1": 19918
+  },
+  "S25->S26": {
+   "courses": 676,
+   "ugrad_t0": 20503,
+   "ugrad_t1": 19162
+  }
+ },
+ "benchmark": {
+  "gened_fall": {
+   "gap_pp": 14.6,
+   "ci": [
+    -9.7,
+    36.9
+   ],
+   "pre_min": -13.4,
+   "pre_max": 18.7,
+   "pre_pairs": 4,
+   "z": 1.1,
+   "outside_pre_range": false
+  },
+  "small_fall": {
+   "gap_pp": 13.9,
+   "ci": [
+    5.6,
+    21.9
+   ],
+   "pre_min": 8.6,
+   "pre_max": 18.7,
+   "pre_pairs": 4,
+   "z": 0.2,
+   "outside_pre_range": false
+  },
+  "grad_fall": {
+   "gap_pp": -7.9,
+   "ci": [
+    -19.7,
+    3.1
+   ],
+   "pre_min": -0.0,
+   "pre_max": 28.8,
+   "pre_pairs": 4,
+   "z": -1.4,
+   "outside_pre_range": true
+  },
+  "cs_fall": {
+   "gap_pp": -26.0,
+   "ci": [
+    -38.9,
+    -1.9
+   ],
+   "pre_min": -24.2,
+   "pre_max": 12.9,
+   "pre_pairs": 4,
+   "z": -1.3,
+   "outside_pre_range": true
+  },
+  "seas_fall": {
+   "gap_pp": -0.1,
+   "ci": [
+    -16.9,
+    12.7
+   ],
+   "pre_min": -12.9,
+   "pre_max": 26.9,
+   "pre_pairs": 4,
+   "z": -0.2,
+   "outside_pre_range": false
+  },
+  "quant_fall": {
+   "gap_pp": -1.0,
+   "ci": [
+    -9.6,
+    8.5
+   ],
+   "pre_min": -1.2,
+   "pre_max": 9.2,
+   "pre_pairs": 4,
+   "z": -1.2,
+   "outside_pre_range": false
+  },
+  "premed_fall": {
+   "gap_pp": -1.4,
+   "ci": [
+    -9.1,
+    6.2
+   ],
+   "pre_min": -5.7,
+   "pre_max": 15.6,
+   "pre_pairs": 4,
+   "z": -0.5,
+   "outside_pre_range": false
+  },
+  "gened_spring": {
+   "gap_pp": -14.1,
+   "ci": [
+    -42.6,
+    26.3
+   ],
+   "pre_min": -35.0,
+   "pre_max": 17.3,
+   "pre_pairs": 3,
+   "z": -0.4,
+   "outside_pre_range": false
+  },
+  "small_spring": {
+   "gap_pp": 14.7,
+   "ci": [
+    6.0,
+    23.7
+   ],
+   "pre_min": 9.9,
+   "pre_max": 20.3,
+   "pre_pairs": 3,
+   "z": -0.1,
+   "outside_pre_range": false
+  },
+  "grad_spring": {
+   "gap_pp": 3.3,
+   "ci": [
+    -11.4,
+    21.0
+   ],
+   "pre_min": -1.0,
+   "pre_max": 28.1,
+   "pre_pairs": 3,
+   "z": -0.5,
+   "outside_pre_range": false
+  },
+  "cs_spring": {
+   "gap_pp": -13.9,
+   "ci": [
+    -27.3,
+    2.8
+   ],
+   "pre_min": -25.2,
+   "pre_max": 4.1,
+   "pre_pairs": 3,
+   "z": -0.1,
+   "outside_pre_range": false
+  },
+  "seas_spring": {
+   "gap_pp": -0.6,
+   "ci": [
+    -9.7,
+    8.9
+   ],
+   "pre_min": -0.8,
+   "pre_max": 11.1,
+   "pre_pairs": 3,
+   "z": -1.1,
+   "outside_pre_range": false
+  },
+  "quant_spring": {
+   "gap_pp": 1.8,
+   "ci": [
+    -9.2,
+    12.3
+   ],
+   "pre_min": -1.3,
+   "pre_max": 8.0,
+   "pre_pairs": 3,
+   "z": -0.1,
+   "outside_pre_range": false
+  },
+  "premed_spring": {
+   "gap_pp": 7.1,
+   "ci": [
+    -4.0,
+    19.6
+   ],
+   "pre_min": -9.5,
+   "pre_max": 5.1,
+   "pre_pairs": 3,
+   "z": 1.4,
+   "outside_pre_range": true
+  }
+ },
+ "all_gaps": {
+  "gened_F21->F22": -13.4,
+  "small_F21->F22": 18.7,
+  "grad_F21->F22": 28.8,
+  "cs_F21->F22": 12.9,
+  "seas_F21->F22": 26.9,
+  "quant_F21->F22": 4.1,
+  "premed_F21->F22": -5.7,
+  "gened_F22->F23": 18.7,
+  "small_F22->F23": 8.6,
+  "grad_F22->F23": 0.2,
+  "cs_F22->F23": -8.6,
+  "seas_F22->F23": -12.9,
+  "quant_F22->F23": -1.2,
+  "premed_F22->F23": 0.2,
+  "gened_F23->F24": -8.1,
+  "small_F23->F24": 11.6,
+  "grad_F23->F24": 17.1,
+  "cs_F23->F24": -1.6,
+  "seas_F23->F24": -6.2,
+  "quant_F23->F24": 9.2,
+  "premed_F23->F24": 1.0,
+  "gened_F24->F25": -1.5,
+  "small_F24->F25": 12.6,
+  "grad_F24->F25": -0.0,
+  "cs_F24->F25": -24.2,
+  "seas_F24->F25": 5.4,
+  "quant_F24->F25": 3.9,
+  "premed_F24->F25": 15.6,
+  "gened_F25->F26": 14.6,
+  "small_F25->F26": 13.9,
+  "grad_F25->F26": -7.9,
+  "cs_F25->F26": -26.0,
+  "seas_F25->F26": -0.1,
+  "quant_F25->F26": -1.0,
+  "premed_F25->F26": -1.4,
+  "gened_S22->S23": 12.7,
+  "small_S22->S23": 15.2,
+  "grad_S22->S23": -1.0,
+  "cs_S22->S23": -15.0,
+  "seas_S22->S23": 11.1,
+  "quant_S22->S23": -1.3,
+  "premed_S22->S23": -9.5,
+  "gened_S23->S24": -35.0,
+  "small_S23->S24": 20.3,
+  "grad_S23->S24": 28.1,
+  "cs_S23->S24": 4.1,
+  "seas_S23->S24": 7.3,
+  "quant_S23->S24": 8.0,
+  "premed_S23->S24": -6.1,
+  "gened_S24->S25": 17.3,
+  "small_S24->S25": 9.9,
+  "grad_S24->S25": 5.3,
+  "cs_S24->S25": -25.2,
+  "seas_S24->S25": -0.8,
+  "quant_S24->S25": 0.5,
+  "premed_S24->S25": 5.1,
+  "gened_S25->S26": -14.1,
+  "small_S25->S26": 14.7,
+  "grad_S25->S26": 3.3,
+  "cs_S25->S26": -13.9,
+  "seas_S25->S26": -0.6,
+  "quant_S25->S26": 1.8,
+  "premed_S25->S26": 7.1
+ },
+ "dept_fall": {
+  "Computer Science": {
+   "gap_pp": -24.5,
+   "z": -1.4,
+   "pre_min": -22.5,
+   "pre_max": 12.0
+  },
+  "Psychology": {
+   "gap_pp": -20.1,
+   "z": -3.5,
+   "pre_min": -7.6,
+   "pre_max": 2.7
+  },
+  "Social Studies": {
+   "gap_pp": -10.2,
+   "z": -2.6,
+   "pre_min": 1.2,
+   "pre_max": 15.9
+  },
+  "Mathematics": {
+   "gap_pp": -5.5,
+   "z": -0.8,
+   "pre_min": -10.8,
+   "pre_max": 7.7
+  },
+  "Economics": {
+   "gap_pp": -5.3,
+   "z": -1.2,
+   "pre_min": -7.3,
+   "pre_max": 13.1
+  },
+  "Expository Writing": {
+   "gap_pp": -3.4,
+   "z": -0.4,
+   "pre_min": -6.5,
+   "pre_max": 6.3
+  },
+  "English": {
+   "gap_pp": -2.3,
+   "z": -0.2,
+   "pre_min": -24.0,
+   "pre_max": 18.8
+  },
+  "Organismic & Evolutionary Biol": {
+   "gap_pp": -1.1,
+   "z": -0.1,
+   "pre_min": -13.4,
+   "pre_max": 14.4
+  },
+  "Romance Languages & Lit": {
+   "gap_pp": -1.0,
+   "z": 0.6,
+   "pre_min": -19.3,
+   "pre_max": 5.6
+  },
+  "Molecular & Cellular Biology": {
+   "gap_pp": 1.2,
+   "z": 1.0,
+   "pre_min": -17.5,
+   "pre_max": 1.6
+  },
+  "Applied Mathematics": {
+   "gap_pp": 1.7,
+   "z": -0.7,
+   "pre_min": 0.7,
+   "pre_max": 17.4
+  },
+  "Engineering Sciences": {
+   "gap_pp": 2.5,
+   "z": 0.0,
+   "pre_min": -21.4,
+   "pre_max": 43.3
+  },
+  "First Year Seminar Program": {
+   "gap_pp": 4.4,
+   "z": 0.5,
+   "pre_min": -12.7,
+   "pre_max": 8.0
+  },
+  "Physics": {
+   "gap_pp": 7.1,
+   "z": 0.1,
+   "pre_min": -2.9,
+   "pre_max": 17.3
+  },
+  "Chemistry & Chemical Biology": {
+   "gap_pp": 7.7,
+   "z": 0.1,
+   "pre_min": 1.4,
+   "pre_max": 18.4
+  },
+  "Government": {
+   "gap_pp": 8.7,
+   "z": 0.2,
+   "pre_min": -21.9,
+   "pre_max": 37.3
+  },
+  "Statistics": {
+   "gap_pp": 8.7,
+   "z": 1.1,
+   "pre_min": -11.5,
+   "pre_max": 7.1
+  },
+  "Neuroscience": {
+   "gap_pp": 10.1,
+   "z": 0.6,
+   "pre_min": 2.5,
+   "pre_max": 12.6
+  },
+  "General Education": {
+   "gap_pp": 13.1,
+   "z": 1.1,
+   "pre_min": -11.6,
+   "pre_max": 16.7
+  },
+  "Sociology": {
+   "gap_pp": 16.1,
+   "z": 1.5,
+   "pre_min": 5.4,
+   "pre_max": 12.2
+  },
+  "East Asian Langs & Civ": {
+   "gap_pp": 17.8,
+   "z": 1.6,
+   "pre_min": -19.4,
+   "pre_max": 11.0
+  }
+ },
+ "dept_spring": {
+  "History of Art & Architecture": {
+   "gap_pp": -27.4,
+   "z": null,
+   "pre_min": -18.4,
+   "pre_max": -18.4
+  },
+  "Computer Science": {
+   "gap_pp": -13.1,
+   "z": -0.1,
+   "pre_min": -24.3,
+   "pre_max": 3.8
+  },
+  "General Education": {
+   "gap_pp": -13.0,
+   "z": -0.4,
+   "pre_min": -32.0,
+   "pre_max": 16.4
+  },
+  "Sociology": {
+   "gap_pp": -10.9,
+   "z": 1.4,
+   "pre_min": -19.5,
+   "pre_max": -13.6
+  },
+  "Statistics": {
+   "gap_pp": -7.2,
+   "z": -1.1,
+   "pre_min": -6.4,
+   "pre_max": 25.1
+  },
+  "Psychology": {
+   "gap_pp": -6.7,
+   "z": -0.9,
+   "pre_min": -4.2,
+   "pre_max": 16.2
+  },
+  "Economics": {
+   "gap_pp": -5.5,
+   "z": -2.9,
+   "pre_min": 0.4,
+   "pre_max": 6.8
+  },
+  "Molecular & Cellular Biology": {
+   "gap_pp": -3.4,
+   "z": -0.1,
+   "pre_min": -15.1,
+   "pre_max": 24.5
+  },
+  "Applied Mathematics": {
+   "gap_pp": -1.9,
+   "z": -0.4,
+   "pre_min": -17.2,
+   "pre_max": 22.1
+  },
+  "Romance Languages & Lit": {
+   "gap_pp": 2.4,
+   "z": 1.6,
+   "pre_min": -15.8,
+   "pre_max": -1.3
+  },
+  "Government": {
+   "gap_pp": 2.5,
+   "z": -0.8,
+   "pre_min": -1.7,
+   "pre_max": 37.1
+  },
+  "Engineering Sciences": {
+   "gap_pp": 3.1,
+   "z": -0.5,
+   "pre_min": -4.8,
+   "pre_max": 16.8
+  },
+  "Neuroscience": {
+   "gap_pp": 3.2,
+   "z": -0.4,
+   "pre_min": -3.7,
+   "pre_max": 17.1
+  },
+  "Expository Writing": {
+   "gap_pp": 3.8,
+   "z": 1.0,
+   "pre_min": -23.2,
+   "pre_max": 1.0
+  },
+  "Chemistry & Chemical Biology": {
+   "gap_pp": 5.7,
+   "z": 3.5,
+   "pre_min": -2.4,
+   "pre_max": 1.1
+  },
+  "Mathematics": {
+   "gap_pp": 5.9,
+   "z": 1.3,
+   "pre_min": -9.5,
+   "pre_max": 4.9
+  },
+  "East Asian Langs & Civ": {
+   "gap_pp": 8.4,
+   "z": 1.3,
+   "pre_min": -15.6,
+   "pre_max": 6.2
+  },
+  "English": {
+   "gap_pp": 10.3,
+   "z": -0.8,
+   "pre_min": 12.8,
+   "pre_max": 34.8
+  },
+  "Philosophy": {
+   "gap_pp": 13.2,
+   "z": null,
+   "pre_min": -28.7,
+   "pre_max": -28.7
+  },
+  "Physics": {
+   "gap_pp": 18.5,
+   "z": 2.2,
+   "pre_min": -7.3,
+   "pre_max": 6.2
+  },
+  "Social Studies": {
+   "gap_pp": 19.8,
+   "z": null,
+   "pre_min": 11.7,
+   "pre_max": 11.7
+  },
+  "Stem Cell & Regenerative Biol": {
+   "gap_pp": 49.4,
+   "z": 0.9,
+   "pre_min": -2.1,
+   "pre_max": 43.2
+  }
+ },
+ "courses": {
+  "COMPSCI 50": {
+   "F21": 659,
+   "F22": 559,
+   "F23": 423,
+   "F24": 345,
+   "F25": 319,
+   "F26": 190
+  },
+  "COMPSCI 61": {
+   "F21": 199,
+   "F22": 183,
+   "F23": 193,
+   "F24": 253,
+   "F25": 168,
+   "F26": 66
+  },
+  "COMPSCI 32": {
+   "F21": 0,
+   "F22": 0,
+   "F23": 0,
+   "F24": 0,
+   "F25": 0,
+   "F26": 0
+  },
+  "COMPSCI 1200": {
+   "F21": 0,
+   "F22": 0,
+   "F23": 0,
+   "F24": 178,
+   "F25": 138,
+   "F26": 91
+  },
+  "MATH MA": {
+   "F21": 236,
+   "F22": 181,
+   "F23": 213,
+   "F24": 192,
+   "F25": 145,
+   "F26": 134
+  },
+  "MATH 1A": {
+   "F21": 251,
+   "F22": 194,
+   "F23": 201,
+   "F24": 232,
+   "F25": 211,
+   "F26": 225
+  },
+  "MATH 1B": {
+   "F21": 265,
+   "F22": 235,
+   "F23": 215,
+   "F24": 237,
+   "F25": 280,
+   "F26": 212
+  },
+  "MATH 21A": {
+   "F21": 272,
+   "F22": 280,
+   "F23": 298,
+   "F24": 348,
+   "F25": 424,
+   "F26": 389
+  },
+  "MATH 21B": {
+   "F21": 123,
+   "F22": 66,
+   "F23": 90,
+   "F24": 69,
+   "F25": 106,
+   "F26": 144
+  },
+  "MATH 22A": {
+   "F21": 210,
+   "F22": 218,
+   "F23": 221,
+   "F24": 188,
+   "F25": 149,
+   "F26": 87
+  },
+  "MATH 25A": {
+   "F21": 28,
+   "F22": 31,
+   "F23": 29,
+   "F24": 23,
+   "F25": 18,
+   "F26": 36
+  },
+  "MATH 55A": {
+   "F21": 47,
+   "F22": 40,
+   "F23": 61,
+   "F24": 52,
+   "F25": 59,
+   "F26": 68
+  },
+  "STAT 104": {
+   "F21": 112,
+   "F22": 77,
+   "F23": 78,
+   "F24": 52,
+   "F25": 110,
+   "F26": 189
+  },
+  "STAT 110": {
+   "F21": 610,
+   "F22": 695,
+   "F23": 521,
+   "F24": 481,
+   "F25": 482,
+   "F26": 489
+  },
+  "ECON 10A": {
+   "F21": 763,
+   "F22": 733,
+   "F23": 683,
+   "F24": 733,
+   "F25": 747,
+   "F26": 670
+  },
+  "ECON 10B": {
+   "F21": 0,
+   "F22": 36,
+   "F23": 69,
+   "F24": 58,
+   "F25": 63,
+   "F26": 64
+  },
+  "PSY 1": {
+   "F21": 380,
+   "F22": 194,
+   "F23": 233,
+   "F24": 228,
+   "F25": 202,
+   "F26": 117
+  },
+  "GOV 50": {
+   "F21": 0,
+   "F22": 114,
+   "F23": 237,
+   "F24": 199,
+   "F25": 173,
+   "F26": 154
+  },
+  "HUMAN 10A": {
+   "F21": 87,
+   "F22": 87,
+   "F23": 87,
+   "F24": 89,
+   "F25": 89,
+   "F26": 89
+  },
+  "LIFESCI 1A": {
+   "F21": 360,
+   "F22": 301,
+   "F23": 221,
+   "F24": 291,
+   "F25": 308,
+   "F26": 271
+  },
+  "EXPOS 20": {
+   "F21": 780,
+   "F22": 700,
+   "F23": 691,
+   "F24": 643,
+   "F25": 679,
+   "F26": 710
+  }
+ },
+ "withdrawals": {
+  "S22": {
+   "n": 29,
+   "per_10k": 10.5
+  },
+  "S24": {
+   "n": 24,
+   "per_10k": 8.5
+  },
+  "S25": {
+   "n": 26,
+   "per_10k": 9.2
+  },
+  "S26": {
+   "n": 35,
+   "per_10k": 13.0
+  }
+ },
+ "median_class": {
+  "F21": 10.0,
+  "S22": 10.0,
+  "F22": 10.0,
+  "S23": 9.0,
+  "F23": 10.0,
+  "S24": 9.0,
+  "F24": 10.0,
+  "S25": 10.0,
+  "F25": 9.0,
+  "S26": 10.0,
+  "F26": 11.0,
+  "S27": 10.0,
+  "F26_sep15": 11.0
+ },
+ "seat_weighted_class": {
+  "F21": 150.2,
+  "S22": 104.5,
+  "F22": 127.6,
+  "S23": 108.5,
+  "F23": 109.8,
+  "S24": 102.4,
+  "F24": 133.6,
+  "S25": 99.6,
+  "F25": 112.7,
+  "S26": 94.6,
+  "F26": 108.2,
+  "S27": 119.7,
+  "F26_sep15": 108.8
+ },
+ "pct_classes_le5": {
+  "F21": 29.2,
+  "S22": 31.0,
+  "F22": 29.9,
+  "S23": 31.9,
+  "F23": 30.4,
+  "S24": 33.7,
+  "F24": 29.8,
+  "S25": 31.8,
+  "F25": 32.5,
+  "S26": 32.9,
+  "F26": 29.4,
+  "S27": 33.1,
+  "F26_sep15": 29.8
+ },
+ "pct_seats_le5": {
+  "F21": 3.5,
+  "S22": 4.1,
+  "F22": 4.0,
+  "S23": 4.6,
+  "F23": 4.1,
+  "S24": 4.8,
+  "F24": 3.9,
+  "S25": 4.4,
+  "F25": 4.4,
+  "S26": 4.7,
+  "F26": 3.8,
+  "S27": 4.4,
+  "F26_sep15": 3.8
+ },
+ "pct_classes_lt50": {
+  "F21": 92.2,
+  "S22": 92.3,
+  "F22": 92.5,
+  "S23": 92.9,
+  "F23": 92.6,
+  "S24": 92.5,
+  "F24": 92.8,
+  "S25": 92.5,
+  "F25": 92.6,
+  "S26": 93.3,
+  "F26": 92.3,
+  "S27": 92.1,
+  "F26_sep15": 92.0
+ },
+ "pct_seats_lt50": {
+  "F21": 48.4,
+  "S22": 52.1,
+  "F22": 50.8,
+  "S23": 53.5,
+  "F23": 51.5,
+  "S24": 53.6,
+  "F24": 50.8,
+  "S25": 53.1,
+  "F25": 51.5,
+  "S26": 55.7,
+  "F26": 52.4,
+  "S27": 50.4,
+  "F26_sep15": 51.6
+ },
+ "corr_day_of_term_small_seats": 0.47,
+ "bunching": {
+  "share of classes with n == 5": {
+   "pre": 4.28,
+   "post": 4.28,
+   "diff_pp": 0.01,
+   "ci": [
+    -1.22,
+    1.23
+   ]
+  },
+  "share of classes with n <= 5": {
+   "pre": 32.23,
+   "post": 32.9,
+   "diff_pp": 0.67,
+   "ci": [
+    -2.06,
+    3.48
+   ]
+  },
+  "share of classes with n == 6": {
+   "pre": 4.21,
+   "post": 4.01,
+   "diff_pp": -0.2,
+   "ci": [
+    -1.35,
+    0.98
+   ]
+  }
+ },
+ "n5_share_by_spring": {
+  "S22": 4.26,
+  "S24": 4.25,
+  "S25": 4.32,
+  "S26": 4.28
+ },
+ "spring_pretrend_residuals": {
+  "pct_seats_lt13": 0.31,
+  "pct_seats_lt20": -0.9,
+  "pct_seats_lt50": 1.88,
+  "seat_weighted_class_size": -3.94
+ },
+ "effective_cap": {
+  "by_term": {
+   "F21": 34.8,
+   "S22": 35.9,
+   "F22": 35.7,
+   "S23": 36.6,
+   "F23": 36.3,
+   "S24": 37.2,
+   "F24": 35.9,
+   "S25": 36.7,
+   "F25": 36.3,
+   "S26": 37.2,
+   "F26": 35.7,
+   "S27": 35.9,
+   "F26_sep15": 35.6
+  },
+  "mean_comparable_terms": 36.2,
+  "min": 34.8,
+  "max": 37.2,
+  "min_term": "F21",
+  "max_term": "S26",
+  "n_terms": 11,
+  "variants_mean": {
+   "class|floor|all": 36.2,
+   "class|round|all": 37.5,
+   "class|floor|no_fysemr": 35.8,
+   "course|floor|all": 33.2
+  },
+  "unit_avg_allowed_pct_mean": 64.2,
+  "median_unit_size": {
+   "F21": 10.0,
+   "S22": 10.0,
+   "F22": 10.0,
+   "S23": 9.0,
+   "F23": 10.0,
+   "S24": 9.0,
+   "F24": 10.0,
+   "S25": 10.0,
+   "F25": 9.0,
+   "S26": 10.0,
+   "F26": 11.0,
+   "S27": 10.0,
+   "F26_sep15": 11.0
+  },
+  "pct_seats_uncapped_mean": 4.2,
+  "pct_seats_allowed_ge50_mean": 18.6,
+  "committee_estimate": 34,
+  "binding_n": 5
+ },
+ "pooled_class_size": {
+  "median_class": 10,
+  "seat_weighted": 114.0,
+  "terms": 11
+ },
+ "pull_date_check": {
+  "ugrad_enrollments": [
+   27467.0,
+   27229.0
+  ],
+  "sections": [
+   2877.0,
+   2938.0
+  ],
+  "pct_seats_in_classes_le12": [
+   16.92,
+   17.13
+  ],
+  "median_class_size": [
+   11.0,
+   11.0
+  ],
+  "effective_cap_pct": [
+   35.58,
+   35.72
+  ]
+ }
+}
