@@ -1,0 +1,4 @@
+measure,pre_pct,post_pct,diff_pp,ci_lo,ci_hi,pre_terms,post_term
+share of classes with n == 5,4.276,4.283,0.006411,-1.217,1.229,S22+S24+S25,S26
+share of classes with n <= 5,32.23,32.9,0.6723,-2.063,3.48,S22+S24+S25,S26
+share of classes with n == 6,4.209,4.011,-0.198,-1.352,0.9793,S22+S24+S25,S26

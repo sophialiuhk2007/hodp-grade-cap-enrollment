@@ -1,8 +1,15 @@
-# Raw registrar exports are not redistributed; see README for where to get them.
-*.csv
-archive/
+# Raw registrar reports are not redistributed. See data/README.md.
+data/raw/
+*.xlsx
 
+# Python
 __pycache__/
-.ipynb_checkpoints/
-.DS_Store
+*.pyc
 .venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

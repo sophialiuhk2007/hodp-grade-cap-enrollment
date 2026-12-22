@@ -1,0 +1,5 @@
+measure,predicted,actual,residual
+pct_seats_lt13,19.41,19.72,0.3062
+pct_seats_lt20,34.68,33.78,-0.8992
+pct_seats_lt50,53.84,55.72,1.88
+seat_weighted_class_size,98.58,94.64,-3.937
